@@ -65,7 +65,7 @@ Netflix-Content-Analysis-Dashboard/
 (Add a screenshot of your dashboard here)
 
 ```md
-![Dashboard Screenshot](Images/dashboard_screenshot.png)
+![Dashboard Screenshot](C:\Users\USER\OneDrive\Pictures\Screenshots\netflix dashboard.png)
 ```
 
 ---
@@ -84,11 +84,12 @@ Netflix-Content-Analysis-Dashboard/
 
 ## 👨‍💻 Author
 
-**Your Name**
+**bongu bharadwaj**
 
 Aspiring Data Analyst | Power BI | SQL | Python | Excel
 
-LinkedIn: Your LinkedIn URL  
+LinkedIn:linkedin.com/in/bharadwaj-bongu-465a54349
+
 GitHub: Your GitHub Profile URL
 
 ---
